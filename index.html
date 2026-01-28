@@ -1,0 +1,44 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>目標達成タイマー</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+    <h1>目標達成タイマー</h1>
+    
+    <div id="timer">
+        <!--目標時間-->
+        <label for="targetTime" class="timerString">今日の目標時間は？</label>
+        <input type="number" id="targetTime" min="1" placeholder="分数を入力">
+        <label for="targetTime" class="timerString">分</label>
+    
+        <!--タイマー-->
+        <p id="timerDisplay">00:00</p>
+
+        <div id="timerButton">
+            <input type="button" id="start" value="スタート">
+            <input type="button" id="pause" value="一時停止">
+            <input type="button" id="reset" value="リセット">
+        </div>
+
+        <!-- 試験日カウントダウン -->
+        <div id="CountdownArea">
+            <input type="date" id="CountdownDate">
+            <p id="CountdownSet">試験日を設定する</p>
+        </div>
+
+
+        <!--記録-->
+        <p id="record"></p>
+        <div id="recordReset">
+            <input type="button" id="recordResetButton" value="記録リセット">
+        </div>
+    </div>
+</body>
+</html>
